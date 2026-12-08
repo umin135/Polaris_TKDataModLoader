@@ -1,6 +1,6 @@
 {
-  "version": "1.150",
-  "dis_version": "v1.150",
+  "version": "1.160",
+  "dis_version": "v1.160",
   "files": [
     { "src": "PolarisTkdataModLoader.asi",                  "dst": "PolarisTkdataModLoader.asi" },
     { "src": "dinput8.dll",                                 "dst": "dinput8.dll" },
